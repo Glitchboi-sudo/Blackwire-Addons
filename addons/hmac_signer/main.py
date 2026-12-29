@@ -8,6 +8,8 @@ from urllib.parse import urlsplit
 
 log = logging.getLogger(__name__)
 
+ORDER = 90  # la última: firma lo que ya cambiaron los demás
+
 FIELDS = [
     {"name": "host", "label": "Host", "type": "text", "placeholder": "api.example.com",
      "help": "Obligatorio: solo se firman los hosts que contengan este texto."},
@@ -60,14 +62,26 @@ def on_request(flow, cfg):
     log.info("Firmado %s %s", request.method, request.path)
 
 
-def on_action(action, request, cfg):
-    if not cfg.get("secret") or not cfg.get("header"):
-        return "Falta la clave o la cabecera: rellénalas en Extensions → Firma HMAC."
+def on_send(request, cfg):
+    """Repeater, Intruder y Collections. El modo crudo se envía tal cual."""
+    host = urlsplit(request["url"]).netloc
+    if "raw" in request or not ready(cfg) or cfg["host"] not in host:
+        return None
+    return signed(request, cfg)
+
+
+def signed(request, cfg):
     now = str(int(time.time()))
     replaced = {cfg["header"].lower(), (cfg.get("timestamp_header") or "").lower()}
     headers = {k: v for k, v in request["headers"].items() if k.lower() not in replaced}
     if cfg.get("timestamp_header"):
         headers[cfg["timestamp_header"]] = now
     headers[cfg["header"]] = signature(cfg, request["method"], request["url"],
-                                       request["body"].encode(), now)
-    return {"request": {**request, "headers": headers}}
+                                       (request["body"] or "").encode(), now)
+    return {**request, "headers": headers}
+
+
+def on_action(action, request, cfg):
+    if not cfg.get("secret") or not cfg.get("header"):
+        return "Falta la clave o la cabecera: rellénalas en Extensions → Firma HMAC."
+    return {"request": signed(request, cfg)}

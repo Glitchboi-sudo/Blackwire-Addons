@@ -1,0 +1,10 @@
+{
+  "id": "rebote",
+  "name": "Rebote",
+  "version": "1.0.0",
+  "description": "Detecta vulnerabilidades ciegas por DNS, HTTP y SMTP con tu servidor interactsh.",
+  "author": "Glitchboi",
+  "license": "GPL-3.0",
+  "tags": ["oob", "ssrf", "xxe"],
+  "min_blackwire": "3.0.0"
+}

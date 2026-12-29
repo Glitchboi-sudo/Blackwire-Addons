@@ -105,7 +105,7 @@ Usa un nombre único, corto y que dé una pista de lo que hace. La carpeta y el 
 
 - Sube `version` en cada cambio. Sin eso la aplicación no ofrece la actualización.
 - `FIELDS` y `ACTIONS` deben ser valores literales. La revisión los lee sin ejecutar el addon.
-- Solo puedes usar la biblioteca estándar, `mitmproxy`, `httpx` y `cryptography`.
+- Solo puedes usar la biblioteca estándar, `mitmproxy`, `httpx`, `h2` y `cryptography`.
 - Si tienes que esperar, usa `async def`. Una llamada bloqueante detiene el proxy completo.
 
 ### Código externo

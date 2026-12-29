@@ -3,6 +3,36 @@
   "version": 1,
   "addons": [
     {
+      "id": "clink",
+      "name": "CLInk",
+      "version": "1.0.0",
+      "description": "Manda un request a sqlmap, ffuf, nuclei o cualquier programa de tu equipo, y trae la salida.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "herramientas",
+        "cli"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "3196452e3ba6cb423e770a1b4a2dd5675dd9c597e4a619864164e2298cf35917"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "9d78968330a86ca1c91f74849501a82a1a9f4a68a518209e545af660b131f20f"
+        },
+        {
+          "path": "main.py",
+          "sha256": "bfebccdf8549e197b4a2a22a63c4e11f5ee447558dd9e16773684bc23fb23d3e"
+        }
+      ]
+    },
+    {
       "id": "copy_as_python",
       "name": "Copiar como Python",
       "version": "1.0.0",
@@ -62,6 +92,36 @@
       ]
     },
     {
+      "id": "dereojo",
+      "name": "DeReojo",
+      "version": "1.0.0",
+      "description": "Revisa el historial sin enviar nada: cookies, CORS, errores, versiones, librerías vulnerables y más.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "pasivo",
+        "issues"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "28280e35ef7077c35406c69efc50f76ff0af5740871a52e7c70f51c6dd69951c"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "29c1509518e801c9c942f7c5843da5cc0d77337ba95c6265b997418102698b4e"
+        },
+        {
+          "path": "main.py",
+          "sha256": "0b6d995d58ec3fa6bfe8c2495e614fc24d22743fd78c8f1629c4016c5d3e2f49"
+        }
+      ]
+    },
+    {
       "id": "forjwt",
       "name": "ForJWT",
       "version": "1.0.0",
@@ -89,6 +149,38 @@
         {
           "path": "main.py",
           "sha256": "2c1aa2de4dfae377e6eddddc168cbb353dabd2e21f8169a5f9b566e1221ec0b9"
+        }
+      ]
+    },
+    {
+      "id": "hashtag",
+      "name": "HashTag",
+      "version": "1.0.0",
+      "description": "Etiquetas dentro del request que se calculan al enviar: firmas HMAC, hashes, hora, UUID y codificaciones.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "requests",
+        "criptografía",
+        "hmac"
+      ],
+      "hooks": [
+        "on_send",
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "67a1fa0f66cbbc6a7d4023a4d092150a4cb1564b80e90d7a83a18f171cb0c04a"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "bf5059709559b09e81ec4ec805fb016d04c3079c894b06c738060d74d4713531"
+        },
+        {
+          "path": "main.py",
+          "sha256": "8ad9f90649c39c0b1bb51642894ce572009a0c46f9d0cb7d7ea0928471c5d8a3"
         }
       ]
     },
@@ -124,7 +216,7 @@
     {
       "id": "hmac_signer",
       "name": "Firma HMAC",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Recalcula la firma HMAC de cada request después de modificarlo, para probar APIs firmadas.",
       "author": "Glitchboi",
       "license": "GPL-3.0",
@@ -135,20 +227,51 @@
       ],
       "hooks": [
         "on_request",
+        "on_send",
         "on_action"
       ],
       "files": [
         {
           "path": "README.md",
-          "sha256": "5464b81c25879387a6e43e2f0593a0403af86e6130797d1f13751381ac583a3b"
+          "sha256": "c0b2e8de0ca2f864891fc2dca9e0db3f16ca48c988cdfeb223b19244dcaa3ce0"
         },
         {
           "path": "addon.json",
-          "sha256": "73f592c945a8ed6b8236d9e1931ce7bb6aca84fc64105a501113f21e7b625fda"
+          "sha256": "91a5231ce46a780a25359d21582aea772899a77ca3ae611bfbd386e6a4e2f57e"
         },
         {
           "path": "main.py",
-          "sha256": "fec72fa04c86c36140486ab213f021286c8dfb4e10db8a2d7d95af7d4fbf2ff2"
+          "sha256": "c25f4890015ad293efa143a6244d7bd02865d45a8fe7f88324641467dbdf073f"
+        }
+      ]
+    },
+    {
+      "id": "no404",
+      "name": "No404",
+      "version": "1.0.0",
+      "description": "Busca contenido oculto a partir de un request y descarta los 404 falsos.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "recon",
+        "fuzzing"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "a4fd5592d5e76b9eb34fa7652d15cde668d2dea0b6076141dbc68f15c526fb94"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "c33b450e46040c72c29f2488f1d57095572bff95ac18719baebc273520bfadef"
+        },
+        {
+          "path": "main.py",
+          "sha256": "ceefe0674d8d6d0fed17029159cdbd514ff512d0aafefa1784783596935fb667"
         }
       ]
     },
@@ -180,6 +303,65 @@
         {
           "path": "main.py",
           "sha256": "708c6bc5d5022181e8fbaabebee319db2ee52c57e11968b995aa53eb7642d7fd"
+        }
+      ]
+    },
+    {
+      "id": "photofinish",
+      "name": "PhotoFinish",
+      "version": "1.0.0",
+      "description": "Envía requests que llegan a la vez para encontrar condiciones de carrera.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "race condition"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "765239c49193973eea0efcbd81c7fcea670390bbfbeffdd78714fa4d1a09a55c"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "7458ad28d30e06ce609b32265308d819a62bc7e4dcafb36f18fd01549d9962fc"
+        },
+        {
+          "path": "main.py",
+          "sha256": "6a9f815d971c05aeedd2b0502d8c29d8f08b0f83d7e3a59d86370fc98cfe385a"
+        }
+      ]
+    },
+    {
+      "id": "pocket",
+      "name": "PoCket",
+      "version": "1.0.0",
+      "description": "Exporta hallazgos y requests con tu propia plantilla, sin credenciales.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "reporte",
+        "poc"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "c5087208609678d01f323224088332b109f2839a266364ed17edc7a63c50a431"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "2e132ca994fac784cd171245fbf56257a1a659570a036a9b8b4bc7fd81cdc849"
+        },
+        {
+          "path": "main.py",
+          "sha256": "8604fcbee8afd022b15ae2b8a9bc5e57b9bdc3786eaae1a721ddd59321ea7200"
         }
       ]
     },
@@ -271,6 +453,38 @@
         {
           "path": "main.py",
           "sha256": "d15df3f980c4c94d3e666dcb104d2aeb9b9e65c7933433aeac82192ee92a96ee"
+        }
+      ]
+    },
+    {
+      "id": "rebote",
+      "name": "Rebote",
+      "version": "1.0.0",
+      "description": "Detecta vulnerabilidades ciegas por DNS, HTTP y SMTP con tu servidor interactsh.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "oob",
+        "ssrf",
+        "xxe"
+      ],
+      "hooks": [
+        "on_send",
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "b3253edacc0e54c93d3d6a599313a3c9206548febc6e18f332633823a69f4b18"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "6bf7fc2341ccc26e16c959ff4644fb93a41226744fcc1b6f3ed20ddf6a8bd8ea"
+        },
+        {
+          "path": "main.py",
+          "sha256": "04df634cf1a68f2bcefe8eb918dc2d0622f64327b34e2a07b5e72c0bc95fba26"
         }
       ]
     }

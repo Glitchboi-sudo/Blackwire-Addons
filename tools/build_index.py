@@ -16,7 +16,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HOOKS = ("on_load", "on_request", "on_response", "on_websocket_message", "on_action")
+HOOKS = ("on_load", "on_request", "on_response", "on_websocket_message", "on_send",
+         "on_action")
+SCOPES = {"request", "requests", "finding", "project"}
 FIELD_TYPES = {"text", "password", "textarea", "number", "checkbox", "select", "list", "note"}
 REQUIRED = ("id", "name", "version", "description", "author", "license", "min_blackwire")
 ID = re.compile(r"[a-z][a-z0-9_]{1,63}")
@@ -76,6 +78,10 @@ def check(folder: Path) -> tuple:
         actions = literal(tree, "ACTIONS") or []
         if any(not a.get("id") or not a.get("label") for a in actions):
             errors.append("ACTIONS: cada acción lleva id y label")
+        names = {f.get("name") for f in literal(tree, "FIELDS") or []}
+        if any(a.get("scope", "request") not in SCOPES or a.get("each", None) not in {None, *names}
+               for a in actions):
+            errors.append("ACTIONS: scope desconocido, o each sin su campo")
         if bool(actions) != ("on_action" in functions):
             errors.append("ACTIONS y on_action van juntos")
     except ValueError:

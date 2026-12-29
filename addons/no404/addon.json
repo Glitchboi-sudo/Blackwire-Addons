@@ -1,0 +1,10 @@
+{
+  "id": "no404",
+  "name": "No404",
+  "version": "1.0.0",
+  "description": "Busca contenido oculto a partir de un request y descarta los 404 falsos.",
+  "author": "Glitchboi",
+  "license": "GPL-3.0",
+  "tags": ["recon", "fuzzing"],
+  "min_blackwire": "3.0.0"
+}

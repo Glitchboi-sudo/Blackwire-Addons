@@ -1,0 +1,10 @@
+{
+  "id": "clink",
+  "name": "CLInk",
+  "version": "1.0.0",
+  "description": "Manda un request a sqlmap, ffuf, nuclei o cualquier programa de tu equipo, y trae la salida.",
+  "author": "Glitchboi",
+  "license": "GPL-3.0",
+  "tags": ["herramientas", "cli"],
+  "min_blackwire": "3.0.0"
+}

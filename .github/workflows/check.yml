@@ -19,4 +19,6 @@ jobs:
           git show "$BASE:index.json" > /tmp/base.json 2>/dev/null || true
           python3 tools/build_index.py --check --base /tmp/base.json
       - name: Pruebas
-        run: python3 -m unittest discover -s tests
+        run: |
+          pip install -q httpx cryptography h2
+          python3 -m unittest discover -s tests

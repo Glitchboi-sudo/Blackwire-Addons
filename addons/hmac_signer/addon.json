@@ -1,7 +1,7 @@
 {
   "id": "hmac_signer",
   "name": "Firma HMAC",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Recalcula la firma HMAC de cada request después de modificarlo, para probar APIs firmadas.",
   "author": "Glitchboi",
   "license": "GPL-3.0",
