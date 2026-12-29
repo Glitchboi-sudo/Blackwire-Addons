@@ -1,0 +1,10 @@
+{
+  "id": "xolo",
+  "name": "Xolo",
+  "version": "1.0.0",
+  "description": "Olfatea parámetros sospechosos y sugiere qué vulnerabilidad probar en cada uno.",
+  "author": "Glitchboi",
+  "license": "GPL-3.0",
+  "tags": ["recon", "parámetros"],
+  "min_blackwire": "3.0.0"
+}

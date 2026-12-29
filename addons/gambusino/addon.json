@@ -1,0 +1,10 @@
+{
+  "id": "gambusino",
+  "name": "Gambusino",
+  "version": "1.0.0",
+  "description": "Extrae rutas, parámetros y subdominios de las respuestas que ya capturaste, sin enviar nada.",
+  "author": "Glitchboi",
+  "license": "GPL-3.0",
+  "tags": ["recon", "javascript", "wordlist"],
+  "min_blackwire": "3.0.0"
+}

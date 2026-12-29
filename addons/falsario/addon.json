@@ -1,0 +1,10 @@
+{
+  "id": "falsario",
+  "name": "Falsario",
+  "version": "1.0.0",
+  "description": "Examina los JWT de un request, prueba claves débiles y los vuelve a firmar para el Repeater.",
+  "author": "Glitchboi",
+  "license": "GPL-3.0",
+  "tags": ["jwt", "autenticación", "criptografía"],
+  "min_blackwire": "3.0.0"
+}
