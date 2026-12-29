@@ -1,4 +1,4 @@
-# Gambusino
+# Buscador de rutas y parámetros
 
 Extrae pistas de una respuesta ya capturada: JavaScript, HTML o JSON. No envía nada. Clic derecho:
 

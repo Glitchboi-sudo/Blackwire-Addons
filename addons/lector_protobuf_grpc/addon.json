@@ -1,6 +1,6 @@
 {
-  "id": "codice",
-  "name": "Códice",
+  "id": "lector_protobuf_grpc",
+  "name": "Lector de Protobuf y gRPC",
   "version": "1.0.0",
   "description": "Lee cuerpos Protobuf, gRPC y gRPC-Web sin tener el .proto.",
   "author": "Glitchboi",

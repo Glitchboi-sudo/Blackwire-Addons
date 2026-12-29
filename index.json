@@ -3,17 +3,17 @@
   "version": 1,
   "addons": [
     {
-      "id": "codice",
-      "name": "Códice",
+      "id": "buscador_rutas_parametros",
+      "name": "Buscador de rutas y parámetros",
       "version": "1.0.0",
-      "description": "Lee cuerpos Protobuf, gRPC y gRPC-Web sin tener el .proto.",
+      "description": "Extrae rutas, parámetros y subdominios de las respuestas que ya capturaste, sin enviar nada.",
       "author": "Glitchboi",
       "license": "GPL-3.0",
       "min_blackwire": "3.0.0",
       "tags": [
-        "protobuf",
-        "grpc",
-        "móvil"
+        "recon",
+        "javascript",
+        "wordlist"
       ],
       "hooks": [
         "on_action"
@@ -21,15 +21,15 @@
       "files": [
         {
           "path": "README.md",
-          "sha256": "18d941f5d8b5f6aa537ad83f102903c306ff9a94187a6910a541cb2445295aca"
+          "sha256": "2225dab650e7610a390100dbd252c7007d7eb72c72e97de3ef14b5804fca12ff"
         },
         {
           "path": "addon.json",
-          "sha256": "5bd950436548e4c23844be2729d4c7c1386702c74e5128174635f2b84c40456f"
+          "sha256": "fc33734a7bf62a029b73e179ad7c83a12bc41f9ac29919c7753ace7e18cd0570"
         },
         {
           "path": "main.py",
-          "sha256": "4ad4815bbb690efd6b9620f4891c798267e7f2fd62f3ac414cfb3c96cca43857"
+          "sha256": "66e0f30fac3b931a91b6c8c9312e0443b0982239a2d6c8cf42bd84bfe395e26f"
         }
       ]
     },
@@ -93,8 +93,39 @@
       ]
     },
     {
-      "id": "falsario",
-      "name": "Falsario",
+      "id": "detector_parametros_sospechosos",
+      "name": "Detector de parámetros sospechosos",
+      "version": "1.0.0",
+      "description": "Olfatea parámetros sospechosos y sugiere qué vulnerabilidad probar en cada uno.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "recon",
+        "parámetros"
+      ],
+      "hooks": [
+        "on_request",
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "c55054f98599514dfa18cac234be89dcdf762873f79c2934eb61177a8970c465"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "e5a1066f546a495d75a2c4e343109cb158da365f110028fd367f959c5f386088"
+        },
+        {
+          "path": "main.py",
+          "sha256": "708c6bc5d5022181e8fbaabebee319db2ee52c57e11968b995aa53eb7642d7fd"
+        }
+      ]
+    },
+    {
+      "id": "falsificador_jwt",
+      "name": "Falsificador de JWT",
       "version": "1.0.0",
       "description": "Examina los JWT de un request, prueba claves débiles y los vuelve a firmar para el Repeater.",
       "author": "Glitchboi",
@@ -111,46 +142,15 @@
       "files": [
         {
           "path": "README.md",
-          "sha256": "dcbda8bc8ae2c65e28164de57cc637ce6bfbac1002150bfe18111f3a66ade77b"
+          "sha256": "c5779d3bec797bdbeaa4faff140f0447c31da4d282e1400ea21e4332d88d5377"
         },
         {
           "path": "addon.json",
-          "sha256": "cf677b99dc2add2e2603f6e2924b2dd06401b2656624ba5f7cbd78cc4e89bd0e"
+          "sha256": "f642015bc04330d8394148af0d47fe459a421334aeeac918b8dc187e79d0e68f"
         },
         {
           "path": "main.py",
-          "sha256": "96bc145b246ee2fcbc4c90737c79efdfac79296e0b2cade75fc8520bfda690a3"
-        }
-      ]
-    },
-    {
-      "id": "gambusino",
-      "name": "Gambusino",
-      "version": "1.0.0",
-      "description": "Extrae rutas, parámetros y subdominios de las respuestas que ya capturaste, sin enviar nada.",
-      "author": "Glitchboi",
-      "license": "GPL-3.0",
-      "min_blackwire": "3.0.0",
-      "tags": [
-        "recon",
-        "javascript",
-        "wordlist"
-      ],
-      "hooks": [
-        "on_action"
-      ],
-      "files": [
-        {
-          "path": "README.md",
-          "sha256": "a3d6d161dfd65df69471ea215c3e7a99a120ae3d35eff2d35df641fad1e6c4fd"
-        },
-        {
-          "path": "addon.json",
-          "sha256": "af901a9f2449c4e226fbb7bbc80d196105cc9859a7b17632294d3151aa47edad"
-        },
-        {
-          "path": "main.py",
-          "sha256": "66e0f30fac3b931a91b6c8c9312e0443b0982239a2d6c8cf42bd84bfe395e26f"
+          "sha256": "2c1aa2de4dfae377e6eddddc168cbb353dabd2e21f8169a5f9b566e1221ec0b9"
         }
       ]
     },
@@ -215,6 +215,37 @@
       ]
     },
     {
+      "id": "lector_protobuf_grpc",
+      "name": "Lector de Protobuf y gRPC",
+      "version": "1.0.0",
+      "description": "Lee cuerpos Protobuf, gRPC y gRPC-Web sin tener el .proto.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "protobuf",
+        "grpc",
+        "móvil"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "8a68f6227318a530e040acb745a40086734fceeae73b511e57387235c23e4603"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "70520e12119a600c47a6236acfc17e1febd7dba0dc3bb6f7b8eb7fd7771530c6"
+        },
+        {
+          "path": "main.py",
+          "sha256": "4ad4815bbb690efd6b9620f4891c798267e7f2fd62f3ac414cfb3c96cca43857"
+        }
+      ]
+    },
+    {
       "id": "rate_limiter",
       "name": "Rate Limiter",
       "version": "1.0.0",
@@ -240,37 +271,6 @@
         {
           "path": "main.py",
           "sha256": "d15df3f980c4c94d3e666dcb104d2aeb9b9e65c7933433aeac82192ee92a96ee"
-        }
-      ]
-    },
-    {
-      "id": "xolo",
-      "name": "Xolo",
-      "version": "1.0.0",
-      "description": "Olfatea parámetros sospechosos y sugiere qué vulnerabilidad probar en cada uno.",
-      "author": "Glitchboi",
-      "license": "GPL-3.0",
-      "min_blackwire": "3.0.0",
-      "tags": [
-        "recon",
-        "parámetros"
-      ],
-      "hooks": [
-        "on_request",
-        "on_action"
-      ],
-      "files": [
-        {
-          "path": "README.md",
-          "sha256": "432fc14b022f990b296b9bc357ff764698efa096f14fef71085c04154a20b307"
-        },
-        {
-          "path": "addon.json",
-          "sha256": "dd7598a3cc3ce02d63a672853d34fc5ad04c8ded6067e6f28447ea7d3ba4698c"
-        },
-        {
-          "path": "main.py",
-          "sha256": "708c6bc5d5022181e8fbaabebee319db2ee52c57e11968b995aa53eb7642d7fd"
         }
       ]
     }

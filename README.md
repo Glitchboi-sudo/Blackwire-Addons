@@ -93,7 +93,7 @@ Si tu addon se basa en el trabajo de alguien más, cítalo y respeta su licencia
 
 ### Nombre
 
-Usa un nombre único. La carpeta y el campo `id` deben coincidir, en minúsculas y con `_` en lugar de espacios. En `description` di qué hace, en una línea.
+Usa un nombre único que diga lo que hace el addon, aunque quede largo. La carpeta y el campo `id` deben coincidir, en minúsculas y con `_` en lugar de espacios. En `description` di qué hace, en una línea.
 
 ### Configuración
 

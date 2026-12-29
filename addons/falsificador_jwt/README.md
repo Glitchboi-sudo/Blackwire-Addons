@@ -1,4 +1,4 @@
-# Falsario
+# Falsificador de JWT
 
 Trabaja con los JWT de un request del historial. Clic derecho:
 

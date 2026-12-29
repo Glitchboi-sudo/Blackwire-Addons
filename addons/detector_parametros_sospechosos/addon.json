@@ -1,6 +1,6 @@
 {
-  "id": "xolo",
-  "name": "Xolo",
+  "id": "detector_parametros_sospechosos",
+  "name": "Detector de parámetros sospechosos",
   "version": "1.0.0",
   "description": "Olfatea parámetros sospechosos y sugiere qué vulnerabilidad probar en cada uno.",
   "author": "Glitchboi",
