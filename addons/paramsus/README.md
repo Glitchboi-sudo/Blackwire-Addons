@@ -1,4 +1,4 @@
-# Detector de parámetros sospechosos
+# ParamSus
 
 Señala los parámetros que merece la pena probar y para qué: IDOR, SSRF, redirección abierta, lectura de archivos, inyección, deserialización, manipulación de importes…
 

@@ -1,6 +1,6 @@
-# Buscador de rutas y parámetros
+# RAP
 
-Extrae pistas de una respuesta ya capturada: JavaScript, HTML o JSON. No envía nada. Clic derecho:
+Rutas, APIs y Parámetros. Extrae pistas de una respuesta ya capturada: JavaScript, HTML o JSON. No envía nada. Clic derecho:
 
 - **Sacar rutas y parámetros**: rutas, nombres de parámetro, subdominios y source maps.
 - **Sacar wordlist**: los nombres, uno por línea, para usarlos en Intruder o en otra herramienta.

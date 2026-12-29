@@ -1,4 +1,4 @@
-# Falsificador de JWT
+# ForJWT
 
 Trabaja con los JWT de un request del historial. Clic derecho:
 

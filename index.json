@@ -3,37 +3,6 @@
   "version": 1,
   "addons": [
     {
-      "id": "buscador_rutas_parametros",
-      "name": "Buscador de rutas y parámetros",
-      "version": "1.0.0",
-      "description": "Extrae rutas, parámetros y subdominios de las respuestas que ya capturaste, sin enviar nada.",
-      "author": "Glitchboi",
-      "license": "GPL-3.0",
-      "min_blackwire": "3.0.0",
-      "tags": [
-        "recon",
-        "javascript",
-        "wordlist"
-      ],
-      "hooks": [
-        "on_action"
-      ],
-      "files": [
-        {
-          "path": "README.md",
-          "sha256": "2225dab650e7610a390100dbd252c7007d7eb72c72e97de3ef14b5804fca12ff"
-        },
-        {
-          "path": "addon.json",
-          "sha256": "fc33734a7bf62a029b73e179ad7c83a12bc41f9ac29919c7753ace7e18cd0570"
-        },
-        {
-          "path": "main.py",
-          "sha256": "66e0f30fac3b931a91b6c8c9312e0443b0982239a2d6c8cf42bd84bfe395e26f"
-        }
-      ]
-    },
-    {
       "id": "copy_as_python",
       "name": "Copiar como Python",
       "version": "1.0.0",
@@ -93,39 +62,8 @@
       ]
     },
     {
-      "id": "detector_parametros_sospechosos",
-      "name": "Detector de parámetros sospechosos",
-      "version": "1.0.0",
-      "description": "Olfatea parámetros sospechosos y sugiere qué vulnerabilidad probar en cada uno.",
-      "author": "Glitchboi",
-      "license": "GPL-3.0",
-      "min_blackwire": "3.0.0",
-      "tags": [
-        "recon",
-        "parámetros"
-      ],
-      "hooks": [
-        "on_request",
-        "on_action"
-      ],
-      "files": [
-        {
-          "path": "README.md",
-          "sha256": "c55054f98599514dfa18cac234be89dcdf762873f79c2934eb61177a8970c465"
-        },
-        {
-          "path": "addon.json",
-          "sha256": "e5a1066f546a495d75a2c4e343109cb158da365f110028fd367f959c5f386088"
-        },
-        {
-          "path": "main.py",
-          "sha256": "708c6bc5d5022181e8fbaabebee319db2ee52c57e11968b995aa53eb7642d7fd"
-        }
-      ]
-    },
-    {
-      "id": "falsificador_jwt",
-      "name": "Falsificador de JWT",
+      "id": "forjwt",
+      "name": "ForJWT",
       "version": "1.0.0",
       "description": "Examina los JWT de un request, prueba claves débiles y los vuelve a firmar para el Repeater.",
       "author": "Glitchboi",
@@ -142,11 +80,11 @@
       "files": [
         {
           "path": "README.md",
-          "sha256": "c5779d3bec797bdbeaa4faff140f0447c31da4d282e1400ea21e4332d88d5377"
+          "sha256": "11df19c5c9cf69c7c1cce0296bb10af8d951706213d095b6c5b57cf9f8e2506b"
         },
         {
           "path": "addon.json",
-          "sha256": "f642015bc04330d8394148af0d47fe459a421334aeeac918b8dc187e79d0e68f"
+          "sha256": "3daa96bdca4b71a048ab2bd0f3b90055d31dddd6070e56c440fbbefa1bb14d53"
         },
         {
           "path": "main.py",
@@ -215,8 +153,39 @@
       ]
     },
     {
-      "id": "lector_protobuf_grpc",
-      "name": "Lector de Protobuf y gRPC",
+      "id": "paramsus",
+      "name": "ParamSus",
+      "version": "1.0.0",
+      "description": "Olfatea parámetros sospechosos y sugiere qué vulnerabilidad probar en cada uno.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "recon",
+        "parámetros"
+      ],
+      "hooks": [
+        "on_request",
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "85a6dc995b618a5553847c940502f1bdeca990ee991c8f445f53337d150c2790"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "8cb0e126986cb3a225d08a4b72e5157c697ac472a809ad0a7a68d62faedc224f"
+        },
+        {
+          "path": "main.py",
+          "sha256": "708c6bc5d5022181e8fbaabebee319db2ee52c57e11968b995aa53eb7642d7fd"
+        }
+      ]
+    },
+    {
+      "id": "protolupa",
+      "name": "ProtoLupa",
       "version": "1.0.0",
       "description": "Lee cuerpos Protobuf, gRPC y gRPC-Web sin tener el .proto.",
       "author": "Glitchboi",
@@ -233,15 +202,46 @@
       "files": [
         {
           "path": "README.md",
-          "sha256": "8a68f6227318a530e040acb745a40086734fceeae73b511e57387235c23e4603"
+          "sha256": "7afab39a4dd44567ffaccd151e1bd3af3f20fe300bea075234fc1dc20fef94d9"
         },
         {
           "path": "addon.json",
-          "sha256": "70520e12119a600c47a6236acfc17e1febd7dba0dc3bb6f7b8eb7fd7771530c6"
+          "sha256": "66772fe3cbc6493b4d05b5f1a2aec0849f17c1f21953632e86312af380883230"
         },
         {
           "path": "main.py",
           "sha256": "4ad4815bbb690efd6b9620f4891c798267e7f2fd62f3ac414cfb3c96cca43857"
+        }
+      ]
+    },
+    {
+      "id": "rap",
+      "name": "RAP",
+      "version": "1.0.0",
+      "description": "Rutas, APIs y Parámetros: los extrae, con los subdominios, de las respuestas que ya capturaste, sin enviar nada.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "recon",
+        "javascript",
+        "wordlist"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "1bf4a78afdd1af5bc103b2f69875c4f09e58504bd00f6879e49063523167eae1"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "e624cd5777e8f22347fcd6cb64de03eedd80f32737c50050f8d9bacd0ae53890"
+        },
+        {
+          "path": "main.py",
+          "sha256": "66e0f30fac3b931a91b6c8c9312e0443b0982239a2d6c8cf42bd84bfe395e26f"
         }
       ]
     },

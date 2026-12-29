@@ -113,7 +113,7 @@ class AddonTests(unittest.TestCase):
 
 class JwtTests(unittest.TestCase):
     def setUp(self):
-        self.addon = load("falsificador_jwt")
+        self.addon = load("forjwt")
         self.head, self.payload = {"alg": "HS256", "typ": "JWT"}, {"sub": "7", "role": "user"}
         self.token = self.addon.sign(self.head, self.payload, b"api_secret")
         self.request = request("GET", f"https://shop.test/?t={self.token}",
@@ -185,7 +185,7 @@ class ReconTests(unittest.TestCase):
         return {**request("GET", url, sent), "response_body": body}
 
     def test_routes(self):
-        addon = load("buscador_rutas_parametros")
+        addon = load("rap")
         js = """fetch("/api/v1/users?id=" + x); get('api/orders'); a="https://admin.shop.test/panel";
             t="text/html"; i="/img/logo.png"; d="dd/mm"; r="./chunk/a.js"; j="https:\\/\\/cdn.shop.test\\/z";
             <input type=text name="csrf_token"> //# sourceMappingURL=app.js.map"""
@@ -201,7 +201,7 @@ class ReconTests(unittest.TestCase):
         self.assertIn("No hay nada", addon.on_action("routes", self.answer(None, "https://1.1.1.1/"), config(addon)))
 
     def test_routes_are_fast_on_big_bundles(self):
-        addon, start = load("buscador_rutas_parametros"), time.monotonic()
+        addon, start = load("rap"), time.monotonic()
         for body in ('"' + "a/" * 500000, "a.b-" * 300000, '"/a' * 300000, "<input " * 100000):
             addon.on_action("routes", self.answer(body), config(addon))
         self.assertLess(time.monotonic() - start, 10)
@@ -209,7 +209,7 @@ class ReconTests(unittest.TestCase):
     def test_suspicious_parameters(self):
         import contextlib
         import io
-        addon = load("detector_parametros_sospechosos")
+        addon = load("paramsus")
         cases = {("redirectUrl", "/home"): "Redirección abierta", ("x", "https://h/"): "URL",
                  ("user_id", "5"): "IDOR", ("f", "../../etc/a.conf"): "ruta", ("cmd", "ls"): "comandos",
                  ("d", "rO0ABXNy"): "Java", ("isAdmin", "false"): "privilegios", ("amount", "5"): "importe"}
@@ -240,7 +240,7 @@ class ProtobufTests(unittest.TestCase):
             text = data.decode()
         except UnicodeDecodeError:
             text = data.decode("latin-1")
-        return "\n".join(load("lector_protobuf_grpc").read(text))
+        return "\n".join(load("protolupa").read(text))
 
     def test_messages(self):
         text = self.read(self.MESSAGE)

@@ -1,4 +1,4 @@
-# Lector de Protobuf y gRPC
+# ProtoLupa
 
 Lee cuerpos Protobuf, gRPC, gRPC-Web y gRPC-Web-Text sin tener el `.proto`. Clic derecho → **Leer Protobuf / gRPC**.
 
