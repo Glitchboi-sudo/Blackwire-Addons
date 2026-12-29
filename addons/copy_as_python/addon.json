@@ -1,0 +1,10 @@
+{
+  "id": "copy_as_python",
+  "name": "Copiar como Python",
+  "version": "1.0.0",
+  "description": "Convierte un request del historial en un script de Python con requests.",
+  "author": "Glitchboi",
+  "license": "GPL-3.0",
+  "tags": ["scripts"],
+  "min_blackwire": "3.0.0"
+}

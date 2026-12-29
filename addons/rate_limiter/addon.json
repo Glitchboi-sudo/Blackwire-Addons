@@ -1,0 +1,10 @@
+{
+  "id": "rate_limiter",
+  "name": "Rate Limiter",
+  "version": "1.0.0",
+  "description": "Separa los requests del proxy en el tiempo para no saturar el objetivo ni activar bloqueos.",
+  "author": "Glitchboi",
+  "license": "GPL-3.0",
+  "tags": ["requests"],
+  "min_blackwire": "3.0.0"
+}

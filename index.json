@@ -1,0 +1,154 @@
+{
+  "format": "blackwire-addons",
+  "version": 1,
+  "addons": [
+    {
+      "id": "copy_as_python",
+      "name": "Copiar como Python",
+      "version": "1.0.0",
+      "description": "Convierte un request del historial en un script de Python con requests.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "scripts"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "cd99bbee32512995011c8c89014975a39565709f2381993eda18bd857d6df79a"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "b119f2aa6d00832d0263400f58650c29d05ff2ad0056f001eb853efeccbf2498"
+        },
+        {
+          "path": "main.py",
+          "sha256": "078425ead55586fe9dd9b56edb56afb170be33ef906975b54351a7b23a3d8d6d"
+        }
+      ]
+    },
+    {
+      "id": "csrf_poc",
+      "name": "PoC de CSRF",
+      "version": "1.0.0",
+      "description": "Genera una página HTML que repite el request con la sesión de quien la abre.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "reporte",
+        "poc"
+      ],
+      "hooks": [
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "c924a5d16892153549eb380e71385aba01f9a54bb97740947acb10bd25756fb0"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "ed87f39ed9870500ceecd0380a8abda8a2901b0d3c8d08bf1b47bfc829d4cfc6"
+        },
+        {
+          "path": "main.py",
+          "sha256": "dd695641bfbcd2d521cb4f6caeebb91e191ba470931a98fb9aa02d370bab979d"
+        }
+      ]
+    },
+    {
+      "id": "headers_injector",
+      "name": "Headers Injector",
+      "version": "1.0.0",
+      "description": "Añade o sustituye cabeceras en los requests que pasan por el proxy.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "requests"
+      ],
+      "hooks": [
+        "on_request"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "d54123289b69244f9982a6c1f32076e80c00abe40d57781f87612b2a80cbea1c"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "c090693c8752ad1c1a0342140d3713915b3271693514ea0c14c43da9f9148d47"
+        },
+        {
+          "path": "main.py",
+          "sha256": "4ea6cd4f5a48ac5ebd5249003cd4eb5a36dff6c167405a64ef31dafef131871f"
+        }
+      ]
+    },
+    {
+      "id": "hmac_signer",
+      "name": "Firma HMAC",
+      "version": "1.0.0",
+      "description": "Recalcula la firma HMAC de cada request después de modificarlo, para probar APIs firmadas.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "requests",
+        "criptografía"
+      ],
+      "hooks": [
+        "on_request",
+        "on_action"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "5464b81c25879387a6e43e2f0593a0403af86e6130797d1f13751381ac583a3b"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "73f592c945a8ed6b8236d9e1931ce7bb6aca84fc64105a501113f21e7b625fda"
+        },
+        {
+          "path": "main.py",
+          "sha256": "fec72fa04c86c36140486ab213f021286c8dfb4e10db8a2d7d95af7d4fbf2ff2"
+        }
+      ]
+    },
+    {
+      "id": "rate_limiter",
+      "name": "Rate Limiter",
+      "version": "1.0.0",
+      "description": "Separa los requests del proxy en el tiempo para no saturar el objetivo ni activar bloqueos.",
+      "author": "Glitchboi",
+      "license": "GPL-3.0",
+      "min_blackwire": "3.0.0",
+      "tags": [
+        "requests"
+      ],
+      "hooks": [
+        "on_request"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "9d15a70948301702b0a61871fc2011973142aeb698ec28c6c0ed80aad71a20b2"
+        },
+        {
+          "path": "addon.json",
+          "sha256": "62018df0b0130363e8e07debe4f087f7588c68d3c5917844911d545e7e6ecc82"
+        },
+        {
+          "path": "main.py",
+          "sha256": "d15df3f980c4c94d3e666dcb104d2aeb9b9e65c7933433aeac82192ee92a96ee"
+        }
+      ]
+    }
+  ]
+}
