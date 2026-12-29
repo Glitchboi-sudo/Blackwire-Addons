@@ -1,10 +1,10 @@
 {
   "id": "dereojo",
   "name": "DeReojo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Revisa el historial sin enviar nada: cookies, CORS, errores, versiones, librerías vulnerables y más.",
   "author": "Glitchboi",
-  "license": "GPL-3.0",
+  "license": "AGPL-3.0",
   "tags": ["pasivo", "issues"],
   "min_blackwire": "3.0.0"
 }

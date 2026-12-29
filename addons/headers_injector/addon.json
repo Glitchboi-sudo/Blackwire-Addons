@@ -1,10 +1,10 @@
 {
   "id": "headers_injector",
   "name": "Headers Injector",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Añade o sustituye cabeceras en los requests que pasan por el proxy.",
   "author": "Glitchboi",
-  "license": "GPL-3.0",
+  "license": "AGPL-3.0",
   "tags": ["requests"],
   "min_blackwire": "3.0.0"
 }

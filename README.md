@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-En_desarrollo-green" alt="Estado" />
-  <img src="https://img.shields.io/badge/license-GNU_GPLv3-blue" alt="Licencia" />
+  <img src="https://img.shields.io/badge/license-GNU_AGPLv3-blue" alt="Licencia" />
   <img src="https://img.shields.io/badge/python-3.11%2B-3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Blackwire-3.0%2B-black" alt="Blackwire" />
 </p>
@@ -126,7 +126,7 @@ Se entregan tal cual, sin garantía. Aceptar un pull request significa que se re
 
 ## Licencia
 
-[GPL-3.0](LICENSE). Cada addon indica la suya en `addon.json`.
+[AGPL-3.0](LICENSE). Cada addon indica la suya en `addon.json`.
 
 ## Créditos
 

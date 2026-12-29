@@ -1,10 +1,10 @@
 {
   "id": "photofinish",
   "name": "PhotoFinish",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Envía requests que llegan a la vez para encontrar condiciones de carrera.",
   "author": "Glitchboi",
-  "license": "GPL-3.0",
+  "license": "AGPL-3.0",
   "tags": ["race condition"],
   "min_blackwire": "3.0.0"
 }

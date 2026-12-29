@@ -1,10 +1,10 @@
 {
   "id": "protolupa",
   "name": "ProtoLupa",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lee cuerpos Protobuf, gRPC y gRPC-Web sin tener el .proto.",
   "author": "Glitchboi",
-  "license": "GPL-3.0",
+  "license": "AGPL-3.0",
   "tags": ["protobuf", "grpc", "móvil"],
   "min_blackwire": "3.0.0"
 }

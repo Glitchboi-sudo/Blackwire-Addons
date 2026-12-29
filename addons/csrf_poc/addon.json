@@ -1,10 +1,10 @@
 {
   "id": "csrf_poc",
   "name": "PoC de CSRF",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Genera una página HTML que repite el request con la sesión de quien la abre.",
   "author": "Glitchboi",
-  "license": "GPL-3.0",
+  "license": "AGPL-3.0",
   "tags": ["reporte", "poc"],
   "min_blackwire": "3.0.0"
 }

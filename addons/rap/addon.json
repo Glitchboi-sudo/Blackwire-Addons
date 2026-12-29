@@ -1,10 +1,10 @@
 {
   "id": "rap",
   "name": "RAP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Rutas, APIs y Parámetros: los extrae, con los subdominios, de las respuestas que ya capturaste, sin enviar nada.",
   "author": "Glitchboi",
-  "license": "GPL-3.0",
+  "license": "AGPL-3.0",
   "tags": ["recon", "javascript", "wordlist"],
   "min_blackwire": "3.0.0"
 }
